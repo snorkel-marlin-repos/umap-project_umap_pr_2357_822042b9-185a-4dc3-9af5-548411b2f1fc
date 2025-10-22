@@ -66,7 +66,7 @@ docker = [
   "uwsgi==2.0.28",
 ]
 sync = [
-  "channels==4.2.0",
+  "channels==4.3.1",
   "daphne==4.1.2",
   "pydantic==2.10.3",
   "websockets==13.1",
